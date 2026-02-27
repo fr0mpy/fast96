@@ -1,0 +1,48 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm:*)",
+      "Bash(npx:*)",
+      "Bash(yarn:*)",
+      "Bash(expo:*)",
+      "Bash(eas:*)",
+      "Bash(git:*)",
+      "Bash(ls:*)",
+      "Bash(cat:*)",
+      "Bash(grep:*)",
+      "Bash(find:*)",
+      "Bash(mkdir:*)",
+      "Bash(rm:*)",
+      "Bash(mv:*)",
+      "Bash(cp:*)",
+      "Read",
+      "Edit",
+      "Write",
+      "Grep",
+      "Glob",
+      "WebFetch"
+    ],
+    "deny": []
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "bash .claude/hooks/session-start.sh"
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "type": "prompt",
+        "prompt": "You are a context classifier for a React Native/Expo project. Read the project map from .claude/CLAUDE.md and classify which rules, skills, and agents are relevant to the user's current prompt. Output only the relevant file paths (max 3 rules, 2 skills). Do not output explanations.",
+        "if": "bash .claude/hooks/prompt-cache.sh"
+      }
+    ]
+  },
+  "sandbox": {
+    "enabled": true,
+    "autoAllow": {
+      "Bash": true
+    }
+  }
+}

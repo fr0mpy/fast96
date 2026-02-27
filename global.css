@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Primary brand colors */
+  --color-primary: #007AFF;
+  --color-secondary: #5856D6;
+
+  /* Text and background */
+  --color-foreground: #000000;
+  --color-background: #FFFFFF;
+  --color-muted: #8E8E93;
+  --color-muted-foreground: #6E6E73;
+
+  /* Borders and focus */
+  --color-border: #E5E5EA;
+  --color-ring: #007AFF;
+
+  /* Status colors */
+  --color-success: #34C759;
+  --color-warning: #FF9500;
+  --color-error: #FF3B30;
+  --color-info: #5AC8FA;
+
+  /* Neumorphic colors */
+  --color-neu-base: #F2F2F7;
+  --color-neu-raised: #FFFFFF;
+  --color-neu-pressed: #E5E5EA;
+
+  /* Shadow colors for neumorphism */
+  --shadow-dark: rgba(0, 0, 0, 0.1);
+  --shadow-light: rgba(255, 255, 255, 0.8);
+}
+
+.dark {
+  /* Primary brand colors - adjusted for dark mode */
+  --color-primary: #0A84FF;
+  --color-secondary: #5E5CE6;
+
+  /* Text and background */
+  --color-foreground: #FFFFFF;
+  --color-background: #000000;
+  --color-muted: #8E8E93;
+  --color-muted-foreground: #AEAEB2;
+
+  /* Borders and focus */
+  --color-border: #38383A;
+  --color-ring: #0A84FF;
+
+  /* Status colors - adjusted for dark mode */
+  --color-success: #30D158;
+  --color-warning: #FF9F0A;
+  --color-error: #FF453A;
+  --color-info: #64D2FF;
+
+  /* Neumorphic colors */
+  --color-neu-base: #1C1C1E;
+  --color-neu-raised: #2C2C2E;
+  --color-neu-pressed: #0A0A0A;
+
+  /* Shadow colors for neumorphism */
+  --shadow-dark: rgba(0, 0, 0, 0.5);
+  --shadow-light: rgba(255, 255, 255, 0.05);
+}

@@ -1,0 +1,131 @@
+{
+  "platform": "react-native",
+  "stylingSystem": "nativewind",
+  "colors": {
+    "primary": "#00af66",
+    "primaryForeground": "#FFFFFF",
+    "secondary": "#6366f1",
+    "secondaryForeground": "#FFFFFF",
+    "destructive": "#ef4444",
+    "destructiveForeground": "#FFFFFF",
+    "info": "#3b82f6",
+    "infoForeground": "#FFFFFF",
+    "warning": "#f59e0b",
+    "warningForeground": "#1a1a1a",
+    "success": "#22c55e",
+    "successForeground": "#FFFFFF",
+    "background": {
+      "light": "#FFFFFF",
+      "dark": "#0a0a0a"
+    },
+    "foreground": {
+      "light": "#1a1a1a",
+      "dark": "#fafafa"
+    },
+    "muted": {
+      "light": "#6b7280",
+      "dark": "#a1a1aa"
+    },
+    "border": {
+      "light": "#e5e7eb",
+      "dark": "#27272a"
+    }
+  },
+  "shadows": {
+    "ios": {
+      "sm": {
+        "shadowColor": "#000",
+        "shadowOffset": { "width": 0, "height": 1 },
+        "shadowOpacity": 0.05,
+        "shadowRadius": 2
+      },
+      "md": {
+        "shadowColor": "#000",
+        "shadowOffset": { "width": 0, "height": 2 },
+        "shadowOpacity": 0.1,
+        "shadowRadius": 4
+      },
+      "lg": {
+        "shadowColor": "#000",
+        "shadowOffset": { "width": 0, "height": 4 },
+        "shadowOpacity": 0.15,
+        "shadowRadius": 8
+      }
+    },
+    "android": {
+      "sm": { "elevation": 2 },
+      "md": { "elevation": 4 },
+      "lg": { "elevation": 8 }
+    }
+  },
+  "radii": {
+    "none": 0,
+    "sm": 6,
+    "md": 10,
+    "lg": 16,
+    "xl": 24,
+    "2xl": 32,
+    "full": 9999
+  },
+  "spacing": {
+    "0": 0,
+    "1": 4,
+    "2": 8,
+    "3": 12,
+    "4": 16,
+    "5": 20,
+    "6": 24,
+    "8": 32,
+    "10": 40,
+    "12": 48,
+    "16": 64,
+    "20": 80,
+    "24": 96
+  },
+  "typography": {
+    "fontFamilies": {
+      "sans": "System",
+      "mono": "monospace"
+    },
+    "sizes": {
+      "xs": { "fontSize": 12, "lineHeight": 16 },
+      "sm": { "fontSize": 14, "lineHeight": 20 },
+      "base": { "fontSize": 16, "lineHeight": 24 },
+      "lg": { "fontSize": 18, "lineHeight": 28 },
+      "xl": { "fontSize": 20, "lineHeight": 28 },
+      "2xl": { "fontSize": 24, "lineHeight": 32 },
+      "3xl": { "fontSize": 30, "lineHeight": 36 },
+      "4xl": { "fontSize": 36, "lineHeight": 40 }
+    },
+    "weights": {
+      "normal": "400",
+      "medium": "500",
+      "semibold": "600",
+      "bold": "700"
+    }
+  },
+  "motion": {
+    "spring": {
+      "default": { "damping": 30, "stiffness": 300, "mass": 1 },
+      "bouncy": { "damping": 20, "stiffness": 400, "mass": 1 },
+      "gentle": { "damping": 40, "stiffness": 200, "mass": 1 },
+      "snappy": { "damping": 30, "stiffness": 500, "mass": 1 }
+    },
+    "timing": {
+      "fast": 150,
+      "normal": 250,
+      "slow": 400
+    }
+  },
+  "touchTargets": {
+    "minimum": 44,
+    "recommended": 48
+  },
+  "zIndex": {
+    "base": 0,
+    "dropdown": 10,
+    "sticky": 20,
+    "modal": 30,
+    "toast": 40
+  }
+}

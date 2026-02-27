@@ -1,0 +1,154 @@
+{
+  "common": {
+    "ok": "OK",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "loading": "Loading...",
+    "retry": "Try Again",
+    "close": "Close",
+    "back": "Back",
+    "next": "Next",
+    "done": "Done",
+    "edit": "Edit",
+    "settings": "Settings"
+  },
+  "navigation": {
+    "home": "Home",
+    "explore": "Explore",
+    "profile": "Profile",
+    "homeTab": "Home tab, fasting dashboard",
+    "exploreTab": "Explore tab, discover fasting protocols",
+    "profileTab": "Profile tab, your profile and settings"
+  },
+  "profile": {
+    "title": "Profile",
+    "subtitle": "Your health profile and settings",
+    "stats": {
+      "title": "Your Progress",
+      "totalFasts": "Total Fasts",
+      "longestFast": "Longest Fast",
+      "currentStreak": "Current Streak",
+      "totalHours": "Total Hours",
+      "noFastsYet": "No fasts completed yet",
+      "days": "days",
+      "hours": "h"
+    },
+    "achievements": {
+      "title": "Achievements",
+      "locked": "Locked",
+      "unlocked": "Unlocked",
+      "first16h": "First 16h Fast",
+      "first16hDesc": "Complete your first 16-hour fast",
+      "first24h": "Full Day Fast",
+      "first24hDesc": "Complete a 24-hour fast",
+      "first48h": "Autophagy Achiever",
+      "first48hDesc": "Complete a 48-hour fast",
+      "first72h": "Stem Cell Booster",
+      "first72hDesc": "Complete a 72-hour fast",
+      "first96h": "Extended Protocol Master",
+      "first96hDesc": "Complete the full 96-hour protocol"
+    },
+    "settings": {
+      "title": "Settings",
+      "theme": "Theme",
+      "themeLight": "Light",
+      "themeDark": "Dark",
+      "themeSystem": "System",
+      "notifications": "Notifications",
+      "notificationsDesc": "Get reminders and milestone alerts",
+      "defaultTarget": "Default Target",
+      "defaultTargetDesc": "Your default fasting goal",
+      "units": "Units",
+      "unitsMetric": "Metric",
+      "unitsImperial": "Imperial",
+      "signOut": "Sign Out",
+      "signOutConfirm": "Are you sure you want to sign out?",
+      "version": "Version"
+    },
+    "header": {
+      "guest": "Guest User",
+      "editProfile": "Edit Profile"
+    }
+  },
+  "explore": {
+    "title": "Explore Fasting",
+    "subtitle": "Discover protocols and learn more",
+    "featured": {
+      "title": "Featured Protocol",
+      "startButton": "Start This Protocol"
+    },
+    "protocols": {
+      "title": "All Protocols",
+      "168": {
+        "title": "16:8 Intermittent",
+        "description": "Daily 16-hour fast with 8-hour eating window"
+      },
+      "omad": {
+        "title": "OMAD",
+        "description": "One meal a day - 24 hour fast"
+      },
+      "36h": {
+        "title": "36-Hour Fast",
+        "description": "Extended fast with enhanced autophagy"
+      },
+      "48h": {
+        "title": "48-Hour Fast",
+        "description": "Deep autophagy and cellular cleanup"
+      },
+      "72h": {
+        "title": "72-Hour Fast",
+        "description": "Stem cell regeneration begins"
+      },
+      "96h": {
+        "title": "96-Hour Protocol",
+        "description": "Complete cellular renewal protocol"
+      },
+      "difficulty": {
+        "beginner": "Beginner",
+        "intermediate": "Intermediate",
+        "advanced": "Advanced"
+      }
+    },
+    "learnMore": {
+      "title": "Learn More",
+      "stages": "What happens at each stage",
+      "stagesDesc": "Understand the metabolic changes during fasting",
+      "benefits": "Benefits of extended fasting",
+      "benefitsDesc": "Science-backed health benefits",
+      "breakFast": "How to break a fast safely",
+      "breakFastDesc": "Best practices for ending your fast"
+    }
+  },
+  "fasting": {
+    "stages": {
+      "fed": "Fed State",
+      "early": "Early Fasting",
+      "ketosis": "Ketosis",
+      "autophagy": "Autophagy",
+      "deepAutophagy": "Deep Autophagy",
+      "renewal": "Cellular Renewal"
+    },
+    "timeline": {
+      "accessibilityLabel": "Fasting progress: {{stage}}, {{progress}}% complete, {{hours}} hours elapsed",
+      "accessibilityHint": "Shows your current fasting stage and progress",
+      "nextStageIn": "{{hours}}h to",
+      "completed": "Protocol Complete!"
+    }
+  },
+  "accessibility": {
+    "loading": "Loading content",
+    "close": "Close",
+    "back": "Go back",
+    "menu": "Open menu",
+    "selected": "Selected",
+    "notSelected": "Not selected",
+    "enabled": "Enabled",
+    "disabled": "Disabled"
+  },
+  "errors": {
+    "generic": "Something went wrong",
+    "network": "Network error. Please check your connection.",
+    "tryAgain": "Please try again later"
+  }
+}
